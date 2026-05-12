@@ -5,6 +5,45 @@ app_description = "customization of recruitment"
 app_email = "it@gmail.com"
 app_license = "mit"
 
+
+
+
+
+fixtures = [
+    "Custom Field",
+    "Workflow",
+    "Workflow State",
+    "Workflow Action",
+    "DocPerm",
+    "Property Setter",
+    "Client Script",
+    "Server Script",
+
+    {
+        "doctype": "DocType",
+        "filters": [
+            ["name", "in", [
+                "Committee Question",
+                "Interview Questions",
+                "Applicant Qualification",
+                "HR1",
+                "Interview Detail"
+            ]]
+        ]
+    },
+
+    {
+        "doctype": "Role",
+        "filters": [
+            ["name", "in", [
+                "Section Head",
+                "Department Manager"
+            ]]
+        ]
+    }
+
+]                                                                                    
+
 # Apps
 # ------------------
 
