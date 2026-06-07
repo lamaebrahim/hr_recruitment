@@ -1,0 +1,308 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-02-09 12:25:09.458502",
+  "name": "Dep approve",
+  "style": "",
+  "workflow_state_name": "Dep approve"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-02-11 10:27:42.738403",
+  "name": "Cancelled",
+  "style": "",
+  "workflow_state_name": "Cancelled"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-02-19 12:17:18.521116",
+  "name": "Open",
+  "style": "",
+  "workflow_state_name": "Open"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-02-19 12:17:47.016558",
+  "name": "Longlist",
+  "style": "",
+  "workflow_state_name": "Longlist"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-02-19 12:18:13.477219",
+  "name": "Shortlist",
+  "style": "",
+  "workflow_state_name": "Shortlist"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-03-02 12:36:39.166952",
+  "name": "Department Approve",
+  "style": "",
+  "workflow_state_name": "Department Approve"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-13 12:55:00.153192",
+  "name": "HR Revirw",
+  "style": "",
+  "workflow_state_name": "HR Revirw"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-13 12:56:24.103968",
+  "name": "waiting HR",
+  "style": "",
+  "workflow_state_name": "waiting HR"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-13 12:56:44.931721",
+  "name": "waiting System",
+  "style": "",
+  "workflow_state_name": "waiting System"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-26 11:11:17.309547",
+  "name": "Accepted",
+  "style": "",
+  "workflow_state_name": "Accepted"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-26 11:13:07.133065",
+  "name": "Approved by system manager",
+  "style": "",
+  "workflow_state_name": "Approved by system manager"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-26 11:14:44.112905",
+  "name": "Return to HR",
+  "style": "",
+  "workflow_state_name": "Return to HR"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-26 13:14:41.573774",
+  "name": "complate",
+  "style": "",
+  "workflow_state_name": "complate"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-28 13:32:48.373701",
+  "name": "Open&Approved",
+  "style": "",
+  "workflow_state_name": "Open&Approved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-02-09 12:25:54.625171",
+  "name": "Submitted",
+  "style": "",
+  "workflow_state_name": "Submitted"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-26 11:15:19.115986",
+  "name": "Employee Created",
+  "style": "",
+  "workflow_state_name": "Employee Created"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-26 11:52:41.735567",
+  "name": "In Progress",
+  "style": "",
+  "workflow_state_name": "In Progress"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-26 13:15:23.642265",
+  "name": "complete",
+  "style": "",
+  "workflow_state_name": "complete"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-03-02 13:06:53.256983",
+  "name": "Pending Department",
+  "style": "",
+  "workflow_state_name": "Pending Department"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-13 14:06:24.729494",
+  "name": "Open & Approved",
+  "style": "",
+  "workflow_state_name": "Open & Approved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-13 13:15:26.541478",
+  "name": "HR job opening",
+  "style": "",
+  "workflow_state_name": "HR job opening"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-26 11:14:16.837746",
+  "name": "Postponed",
+  "style": "",
+  "workflow_state_name": "Postponed"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-26 12:29:27.077132",
+  "name": "In Process",
+  "style": "",
+  "workflow_state_name": "In Process"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-26 11:53:13.683172",
+  "name": "Completed",
+  "style": "",
+  "workflow_state_name": "Completed"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-02-09 12:43:17.998064",
+  "name": "HR Approval",
+  "style": "",
+  "workflow_state_name": "HR Approval"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "ok-sign",
+  "modified": "2026-02-03 13:51:42.397371",
+  "name": "Approved",
+  "style": "Success",
+  "workflow_state_name": "Approved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-02-09 12:25:30.296440",
+  "name": "Dept Approved",
+  "style": "",
+  "workflow_state_name": "Dept Approved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-26 11:12:37.622482",
+  "name": "Pending System Approval",
+  "style": "",
+  "workflow_state_name": "Pending System Approval"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-02-11 10:24:03.931559",
+  "name": "Open & Apprved",
+  "style": "",
+  "workflow_state_name": "Open & Apprved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-02-09 12:21:42.574888",
+  "name": "Draft",
+  "style": "",
+  "workflow_state_name": "Draft"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-13 12:55:25.351479",
+  "name": "System Review",
+  "style": "",
+  "workflow_state_name": "System Review"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-04-13 13:01:31.752052",
+  "name": "HR Review",
+  "style": "",
+  "workflow_state_name": "HR Review"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "remove",
+  "modified": "2026-02-03 13:51:42.398930",
+  "name": "Rejected",
+  "style": "Danger",
+  "workflow_state_name": "Rejected"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "question-sign",
+  "modified": "2026-02-03 13:51:42.394543",
+  "name": "Pending",
+  "style": "",
+  "workflow_state_name": "Pending"
+ }
+]

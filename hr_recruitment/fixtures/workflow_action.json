@@ -1,0 +1,191 @@
+[
+ {
+  "completed_by": "hussam@ortas.online",
+  "completed_by_role": "Department Manager",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-04-27 11:10:26.684290",
+  "name": "0rqq65pm69",
+  "permitted_roles": [
+   {
+    "parent": "0rqq65pm69",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Department Manager"
+   }
+  ],
+  "reference_doctype": "Job Requisition",
+  "reference_name": "HR2026-JRR-0031",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending"
+ },
+ {
+  "completed_by": "iyad@ortas.online",
+  "completed_by_role": "HR Manager",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-04-27 11:11:10.516035",
+  "name": "19heaodffv",
+  "permitted_roles": [
+   {
+    "parent": "19heaodffv",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HR Manager"
+   }
+  ],
+  "reference_doctype": "Job Requisition",
+  "reference_name": "HR2026-JRR-0031",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "HR Review"
+ },
+ {
+  "completed_by": "brselo@ortas.online",
+  "completed_by_role": "System Manager",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-04-27 11:12:10.129933",
+  "name": "1s5d9sca3h",
+  "permitted_roles": [
+   {
+    "parent": "1s5d9sca3h",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "System Manager"
+   }
+  ],
+  "reference_doctype": "Job Requisition",
+  "reference_name": "HR2026-JRR-0031",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "System Review"
+ },
+ {
+  "completed_by": "iyad@ortas.online",
+  "completed_by_role": "HR Manager",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-04-27 12:24:19.011632",
+  "name": "c4u46mmort",
+  "permitted_roles": [
+   {
+    "parent": "c4u46mmort",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HR Manager"
+   }
+  ],
+  "reference_doctype": "Employee Onboarding",
+  "reference_name": "HR-EMP-ONB-2026-00004",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "In Process"
+ },
+ {
+  "completed_by": "iyad@ortas.online",
+  "completed_by_role": "HR Manager",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-04-27 12:25:51.938364",
+  "name": "d1v7jkitgq",
+  "permitted_roles": [
+   {
+    "parent": "d1v7jkitgq",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HR Manager"
+   }
+  ],
+  "reference_doctype": "Employee Onboarding",
+  "reference_name": "HR-EMP-ONB-2026-00004",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "complete"
+ },
+ {
+  "completed_by": "brselo@ortas.online",
+  "completed_by_role": "System Manager",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-04-27 12:26:27.693618",
+  "name": "dd5pihfgqm",
+  "permitted_roles": [
+   {
+    "parent": "dd5pihfgqm",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "System Manager"
+   }
+  ],
+  "reference_doctype": "Employee Onboarding",
+  "reference_name": "HR-EMP-ONB-2026-00004",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending System Approval"
+ },
+ {
+  "completed_by": "hussam@ortas.online",
+  "completed_by_role": "Department Manager",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-04-28 13:45:49.505987",
+  "name": "7l7mmrale1",
+  "permitted_roles": [
+   {
+    "parent": "7l7mmrale1",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Department Manager"
+   }
+  ],
+  "reference_doctype": "Job Requisition",
+  "reference_name": "HR2026-JRR-0032",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending"
+ },
+ {
+  "completed_by": "iyad@ortas.online",
+  "completed_by_role": "HR Manager",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-04-28 13:45:51.490347",
+  "name": "7lrsl6mklq",
+  "permitted_roles": [
+   {
+    "parent": "7lrsl6mklq",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HR Manager"
+   }
+  ],
+  "reference_doctype": "Job Requisition",
+  "reference_name": "HR2026-JRR-0032",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "HR Review"
+ },
+ {
+  "completed_by": "brselo@ortas.online",
+  "completed_by_role": "System Manager",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-04-28 13:46:01.940497",
+  "name": "7p3fun5cms",
+  "permitted_roles": [
+   {
+    "parent": "7p3fun5cms",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "System Manager"
+   }
+  ],
+  "reference_doctype": "Job Requisition",
+  "reference_name": "HR2026-JRR-0032",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "System Review"
+ }
+]
